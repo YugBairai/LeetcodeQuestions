@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0042-trapping-rain-water) |
+| [0066-plus-one](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0066-plus-one) |
 | [0135-candy](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0135-candy) |
 | [0413-arithmetic-slices](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0413-arithmetic-slices) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0069-sqrtx) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/YugBairai/LeetcodeQuestions/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [1927-sum-game](https://github.com/YugBairai/LeetcodeQuestions/tree/master/1927-sum-game) |
