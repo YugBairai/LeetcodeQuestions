@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0042-trapping-rain-water) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0042-trapping-rain-water) |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0016-3sum-closest) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/YugBairai/LeetcodeQuestions/tree/master/1385-find-the-distance-value-between-two-arrays) |
