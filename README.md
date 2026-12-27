@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/YugBairai/LeetcodeQuestions/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/YugBairai/LeetcodeQuestions/tree/master/2029-stone-game-ix) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/YugBairai/LeetcodeQuestions/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3894-traffic-signal-color](https://github.com/YugBairai/LeetcodeQuestions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2351-first-letter-to-appear-twice](https://github.com/YugBairai/LeetcodeQuestions/tree/master/2351-first-letter-to-appear-twice) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/YugBairai/LeetcodeQuestions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/YugBairai/LeetcodeQuestions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/YugBairai/LeetcodeQuestions/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/YugBairai/LeetcodeQuestions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3894-traffic-signal-color](https://github.com/YugBairai/LeetcodeQuestions/tree/master/3894-traffic-signal-color) |
 ## Doubly-Linked List
 |  |
 | ------- |
