@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0078-subsets) |
 | [0135-candy](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0135-candy) |
 | [0189-rotate-array](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0209-minimum-size-subarray-sum) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0078-subsets) |
 | [2351-first-letter-to-appear-twice](https://github.com/YugBairai/LeetcodeQuestions/tree/master/2351-first-letter-to-appear-twice) |
 ## Sliding Window
 |  |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0078-subsets) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
