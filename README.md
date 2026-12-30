@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0031-next-permutation) |
+| [0040-combination-sum-ii](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0078-subsets) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0022-generate-parentheses) |
+| [0040-combination-sum-ii](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0078-subsets) |
 ## Heap (Priority Queue)
 |  |
