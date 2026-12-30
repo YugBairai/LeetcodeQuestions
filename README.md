@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0135-candy) |
 | [0189-rotate-array](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0209-minimum-size-subarray-sum) |
+| [0216-combination-sum-iii](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0216-combination-sum-iii) |
 | [0413-arithmetic-slices](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0413-arithmetic-slices) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0022-generate-parentheses) |
 | [0040-combination-sum-ii](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0078-subsets) |
+| [0216-combination-sum-iii](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0216-combination-sum-iii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
