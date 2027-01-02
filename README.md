@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0031-next-permutation) |
 | [0040-combination-sum-ii](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0042-trapping-rain-water) |
+| [0051-n-queens](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0051-n-queens) |
 | [0066-plus-one](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0078-subsets) |
 | [0135-candy](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0135-candy) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0022-generate-parentheses) |
 | [0040-combination-sum-ii](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0216-combination-sum-iii) |
 ## Heap (Priority Queue)
@@ -287,4 +289,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0209-minimum-size-subarray-sum) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/YugBairai/LeetcodeQuestions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
